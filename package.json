@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/FaithMo/simple-calculator-part1#readme",
   "dependencies": {
-    "jasmine": "^3.9.0"
+    "jasmine": "^6.0.0"
   }
 }
